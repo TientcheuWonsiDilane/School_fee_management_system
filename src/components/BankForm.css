@@ -1,0 +1,142 @@
+/* 1. The Dynamic Animated Background */
+.bank-auth-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* Deep energetic gradient: Navy to Electric Blue to Royal Purple */
+    background: linear-gradient(-45deg, #0f172a, #1e293b, #2563eb, #6366f1);
+    background-size: 400% 400%;
+    animation: gradientFlow 15s ease infinite;
+    padding: 20px;
+}
+
+/* 2. The Glass-Effect Card */
+.bank-auth-card {
+    background: rgba(255, 255, 255, 0.98); /* Nearly solid but feels light */
+    width: 100%;
+    max-width: 450px;
+    padding: 50px 40px;
+    border-radius: 24px; /* More rounded for a modern feel */
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    transform: translateY(0);
+    transition: transform 0.3s ease;
+}
+
+/* 3. Typography & Brand */
+.bank-brand {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.bank-logo {
+    font-size: 4rem;
+    margin-bottom: 15px;
+    display: block;
+    filter: drop-shadow(0 0 8px rgba(59, 130, 246, 0.4));
+}
+
+.bank-brand h2 {
+    color: #0f172a;
+    font-size: 2rem;
+    font-weight: 900;
+    letter-spacing: -0.05em;
+}
+
+.bank-brand p {
+    color: #475569;
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+/* 4. Input Styling */
+.bank-input-group {
+    margin-bottom: 25px;
+    display: flex;
+    flex-direction: column;
+}
+
+.bank-input-group label {
+    font-weight: 700;
+    font-size: 0.8rem;
+    margin-bottom: 10px;
+    color: #1e293b;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.bank-input-group input {
+    padding: 15px;
+    border: 2px solid #e2e8f0;
+    border-radius: 12px;
+    outline: none;
+    font-size: 1rem;
+    background: #f8fafc;
+    transition: all 0.3s ease;
+}
+
+.bank-input-group input:focus {
+    border-color: #3b82f6;
+    background: white;
+    box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.1);
+}
+
+/* 5. The "Attention-Grabbing" Button */
+.bank-btn {
+    width: 100%;
+    padding: 16px;
+    /* Gradient button makes it stand out */
+    background: linear-gradient(90deg, #2563eb, #4f46e5);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-weight: 800;
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    cursor: pointer;
+    margin-top: 15px;
+    box-shadow: 0 10px 20px -5px rgba(37, 99, 235, 0.4);
+    transition: all 0.3s ease;
+}
+
+.bank-btn:hover {
+    transform: translateY(-3px);
+    filter: brightness(1.1);
+    box-shadow: 0 20px 25px -5px rgba(37, 99, 235, 0.5);
+}
+
+/* 6. Footer Links */
+.auth-footer {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 0.95rem;
+    color: #64748b;
+}
+
+.auth-footer a {
+    color: #2563eb;
+    font-weight: 800;
+    text-decoration: none;
+    margin-left: 5px;
+}
+
+.auth-footer a:hover {
+    text-decoration: underline;
+}
+
+/* Keyframes for the Background Animation */
+@keyframes gradientFlow {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Responsive adjustments */
+@media (max-width: 480px) {
+    .bank-auth-card {
+        padding: 40px 20px;
+        margin: 10px;
+    }
+}

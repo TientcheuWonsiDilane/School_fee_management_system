@@ -1,0 +1,143 @@
+.reg-container {
+    min-height: 100vh; /* Increased to ensure it covers full screen */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f1f5f9;
+    padding: 40px 20px;
+}
+
+.reg-card {
+    display: flex;
+    background: white;
+    width: 100%;
+    max-width: 950px; /* Slightly wider for better spacing */
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.1);
+}
+
+/* Left Side Info */
+.reg-side-info {
+    flex: 1;
+    background: #3b82f6;
+    color: white;
+    padding: 60px; /* More padding for a premium look */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.reg-side-info h2 { 
+    font-size: 2.8rem; 
+    margin-bottom: 25px; 
+    line-height: 1.1;
+}
+
+.benefits-list { list-style: none; padding: 0; margin-top: 40px; }
+.benefits-list li { 
+    margin-bottom: 20px; 
+    font-weight: 500; 
+    font-size: 1.1rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Right Side Form Area */
+.reg-form-area {
+    flex: 1.6;
+    padding: 60px; /* Increased padding around the form */
+}
+
+.reg-form-area h3 {
+    font-size: 1.8rem;
+    color: #0f172a;
+    margin-bottom: 40px; /* Huge space under the title */
+}
+
+/* The Row Wrapper */
+.input-row {
+    display: flex;
+    gap: 30px; /* More horizontal space between side-by-side inputs */
+    margin-bottom: 10px; /* Small margin because children handle the rest */
+}
+
+/* The Individual Input Container */
+.input-group {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 30px; /* This adds significant space between vertical rows */
+}
+
+.input-group label {
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: #475569;
+    margin-bottom: 12px; /* More space between label text and the box */
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.input-group input, 
+.input-group select {
+    padding: 15px; /* Bigger boxes are easier to click and look better */
+    border: 1px solid #cbd5e1;
+    border-radius: 12px;
+    outline: none;
+    font-size: 1rem;
+    transition: all 0.2s ease;
+    background-color: #f8fafc;
+}
+
+.input-group input:focus { 
+    border-color: #3b82f6; 
+    background-color: #ffffff;
+    box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.1);
+}
+
+.reg-btn {
+    width: 100%;
+    padding: 16px;
+    background: #3b82f6;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-weight: 700;
+    font-size: 1.1rem;
+    cursor: pointer;
+    margin-top: 30px; /* Big gap before the button */
+    transition: background 0.2s;
+}
+
+.reg-btn:hover { 
+    background: #2563eb; 
+    transform: translateY(-1px);
+}
+
+.login-link {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 0.95rem;
+    color: #64748b;
+}
+
+.login-link a { 
+    color: #3b82f6; 
+    font-weight: 700; 
+    text-decoration: none; 
+    margin-left: 5px;
+}
+
+.login-link a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive Logic */
+@media (max-width: 850px) {
+    .reg-card { flex-direction: column; }
+    .reg-side-info { padding: 40px; }
+    .reg-form-area { padding: 40px; }
+    .input-row { flex-direction: column; gap: 0; }
+}

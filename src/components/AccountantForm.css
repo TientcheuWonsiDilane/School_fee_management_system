@@ -1,0 +1,106 @@
+.acc-auth-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* Rich Emerald to Charcoal Gradient */
+    background: linear-gradient(135deg, #064e3b 0%, #022c22 100%);
+    padding: 20px;
+}
+
+.acc-auth-card {
+    background: #ffffff;
+    width: 100%;
+    max-width: 500px;
+    padding: 50px;
+    border-radius: 0px 40px 0px 40px; /* Unique "Architectural" corners */
+    box-shadow: 0 30px 60px rgba(0,0,0,0.4);
+    border-left: 8px solid #10b981; /* Strong green accent bar */
+}
+
+.acc-brand {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.acc-icon {
+    font-size: 3.5rem;
+    margin-bottom: 10px;
+}
+
+.acc-brand h2 {
+    color: #064e3b;
+    font-size: 2rem;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.acc-input-row {
+    display: flex;
+    gap: 20px;
+}
+
+.acc-input-group {
+    margin-bottom: 25px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.acc-input-group label {
+    font-weight: 700;
+    font-size: 0.75rem;
+    color: #374151;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+
+.acc-input-group input {
+    padding: 14px;
+    border: 1.5px solid #d1d5db;
+    border-radius: 4px;
+    background: #f9fafb;
+    outline: none;
+    transition: 0.3s;
+}
+
+.acc-input-group input:focus {
+    border-color: #10b981;
+    background: white;
+}
+
+.acc-btn {
+    width: 100%;
+    padding: 18px;
+    background: #065f46;
+    color: white;
+    border: none;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: 0.4s;
+    margin-top: 10px;
+}
+
+.acc-btn:hover {
+    background: #047857;
+    letter-spacing: 3px; /* Subtle expansion effect */
+}
+
+.acc-footer {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 0.9rem;
+}
+
+.acc-footer a {
+    color: #10b981;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+@media (max-width: 600px) {
+    .acc-input-row { flex-direction: column; gap: 0; }
+    .acc-auth-card { padding: 30px; }
+}
