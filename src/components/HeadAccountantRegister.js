@@ -183,7 +183,7 @@ const HeadAccountantRegister = () => {
                 <input 
                   type="text" 
                   name="schoolPhone"
-                  placeholder="+237 6XX XXX XXX" 
+                  placeholder="+237 6XX XXX XXX " 
                   value={formData.schoolPhone}
                   onChange={handleChange}
                 />
