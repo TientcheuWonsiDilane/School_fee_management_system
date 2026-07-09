@@ -90,7 +90,7 @@ const HeadAccountantRegister = () => {
           )}
 
           <form onSubmit={handleRegister}>
-            <div className="reg-input-group">
+            <div className="input-group">
               <label>Full Name</label>
               <input 
                 type="text" 
@@ -102,7 +102,7 @@ const HeadAccountantRegister = () => {
               />
             </div>
 
-            <div className="reg-input-group">
+            <div className="input-group">
               <label>Email Address</label>
               <input 
                 type="email" 
@@ -114,7 +114,7 @@ const HeadAccountantRegister = () => {
               />
             </div>
 
-            <div className="reg-input-group">
+            <div className="input-group">
               <label>Staff ID / License Number</label>
               <input 
                 type="text" 
@@ -126,8 +126,8 @@ const HeadAccountantRegister = () => {
               />
             </div>
 
-            <div className="reg-input-row">
-              <div className="reg-input-group">
+            <div className="input-row">
+              <div className="input-group">
                 <label>Password</label>
                 <input 
                   type="password" 
@@ -138,7 +138,7 @@ const HeadAccountantRegister = () => {
                   required 
                 />
               </div>
-              <div className="reg-input-group">
+              <div className="input-group">
                 <label>Confirm Password</label>
                 <input 
                   type="password" 
@@ -154,7 +154,7 @@ const HeadAccountantRegister = () => {
             <hr style={{margin: '24px 0', border: 'none', borderTop: '1px solid #e2e8f0'}} />
             <h3 style={{marginBottom: '20px', color: '#0d233a'}}>School Information</h3>
 
-            <div className="reg-input-group">
+            <div className="input-group">
               <label>School Name</label>
               <input 
                 type="text" 
@@ -166,7 +166,7 @@ const HeadAccountantRegister = () => {
               />
             </div>
 
-            <div className="reg-input-group">
+            <div className="input-group">
               <label>School Address</label>
               <input 
                 type="text" 
@@ -177,8 +177,8 @@ const HeadAccountantRegister = () => {
               />
             </div>
 
-            <div className="reg-input-row">
-              <div className="reg-input-group">
+            <div className="input-row">
+              <div className="input-group">
                 <label>School Phone</label>
                 <input 
                   type="text" 
@@ -188,7 +188,7 @@ const HeadAccountantRegister = () => {
                   onChange={handleChange}
                 />
               </div>
-              <div className="reg-input-group">
+              <div className="input-group">
                 <label>School Email</label>
                 <input 
                   type="email" 
