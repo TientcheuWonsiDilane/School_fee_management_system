@@ -9,6 +9,7 @@ const PaymentSchema = new mongoose.Schema({
   matricule: { type: String, required: true },
   studentName: { type: String, required: true },
   studentClass: { type: String },
+  department: { type: String },
   amount: { type: Number, required: true },
   bankRef: { type: String, required: true, unique: true },
   bankStaff: {
@@ -18,6 +19,11 @@ const PaymentSchema = new mongoose.Schema({
   },
   bankStaffName: { type: String },
   bankBranch: { type: String },
+  school: {
+    type: mongoose.Schema.Types.ObjectId,
+    ref: 'School',
+    default: null
+  },
   receiptNumber: { type: String, unique: true },
   verifiedByAccountant: { type: Boolean, default: false },
   verifiedAt: { type: Date },

@@ -9,9 +9,8 @@ import RoleSelection from './components/RoleSelection';
 import About from './components/About';
 import Contact from './components/Contact';
 import BankLogin from './components/BankLogin';
-import BankRegister from './components/BankRegister';
 import AccountantLogin from './components/AccountantLogin';
-import AccountantRegister from './components/AccountantRegister';
+import HeadAccountantRegister from './components/HeadAccountantRegister';
 import BankDashboard from './components/BankDashboard';
 import AccountantDashboard from './components/AccountantDashboard';
 import AdminDashboard from './components/AdminDashboard';
@@ -34,8 +33,7 @@ function App() {
             <Route path="/login/student" element={<StudentLogin />} />
             <Route path="/login/bank" element={<BankLogin />} />
             <Route path="/login/accountant" element={<AccountantLogin />} />
-            <Route path="/register/bank" element={<BankRegister />} />
-            <Route path="/register/accountant" element={<AccountantRegister />} />
+            <Route path="/register/head-accountant" element={<HeadAccountantRegister />} />
 
             {/* Change Password (for first login) */}
             <Route path="/change-password" element={

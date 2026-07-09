@@ -53,7 +53,7 @@ const StudentLogin = () => {
             <label>Password</label>
             <input 
               type="password" 
-              placeholder="Default: 000000" 
+              placeholder="Default: 00000" 
               value={password}
               onChange={(e) => setPassword(e.target.value)}
               required 
@@ -65,7 +65,7 @@ const StudentLogin = () => {
           </button>
           
           <div className="register-link-container">
-            <p>Default password is <strong>000000</strong> (change on first login)</p>
+            <p>Default password is <strong>00000</strong> (change on first login)</p>
           </div>
         </form>
       </div>

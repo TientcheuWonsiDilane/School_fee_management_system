@@ -21,6 +21,11 @@ const UserSchema = new mongoose.Schema({
   defaultPassword: { type: Boolean, default: false },
   isHeadAccountant: { type: Boolean, default: false },
   isActive: { type: Boolean, default: true },
+  school: {
+    type: mongoose.Schema.Types.ObjectId,
+    ref: 'School',
+    default: null
+  },
   dateRegistered: { type: Date, default: Date.now }
 });
 

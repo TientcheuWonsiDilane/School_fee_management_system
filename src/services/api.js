@@ -38,6 +38,12 @@ export const authAPI = {
       body: JSON.stringify(data),
     }),
 
+  registerHeadAccountant: (data) =>
+    request('/auth/register/head-accountant', {
+      method: 'POST',
+      body: JSON.stringify(data),
+    }),
+
   registerBankStaff: (data) =>
     request('/auth/register/bank', {
       method: 'POST',
@@ -49,6 +55,9 @@ export const authAPI = {
       method: 'POST',
       body: JSON.stringify(data),
     }),
+
+  getSchoolAccountants: () =>
+    request('/auth/school/accountants'),
 
   changePassword: (currentPassword, newPassword) =>
     request('/auth/change-password', {

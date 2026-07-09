@@ -31,7 +31,8 @@ export const createPayment = async (req, res) => {
       bankRef,
       bankStaff: req.user._id,
       bankStaffName: req.user.fullName,
-      bankBranch: req.user.bankBranch
+      bankBranch: req.user.bankBranch,
+      school: req.user.school // Attach the bank staff's school
     });
 
     student.feesPaid = (student.feesPaid || 0) + Number(amount);
@@ -215,11 +216,13 @@ export const generateReceipt = async (req, res) => {
 };
 
 // @route   GET /api/payments
-// @desc    Get all payments (with filters for accountant)
+// @desc    Get payments for the user's school (accountant/admin)
 export const getPayments = async (req, res) => {
   try {
     const { studentClass, department, startDate, endDate, verified, bankStaff } = req.query;
-    const filter = {};
+    
+    // Always filter by the user's school
+    const filter = { school: req.user.school };
 
     if (studentClass) filter.studentClass = studentClass;
     if (department) filter.department = department;
@@ -274,18 +277,22 @@ export const getStudentPayments = async (req, res) => {
 };
 
 // @route   PUT /api/payments/verify/:id
-// @desc    Accountant verifies a payment
+// @desc    Accountant verifies a payment (only own school)
 export const verifyPayment = async (req, res) => {
   try {
-    const payment = await Payment.findByIdAndUpdate(
-      req.params.id,
-      { verifiedByAccountant: true, verifiedAt: new Date() },
-      { new: true }
-    );
-
+    const payment = await Payment.findById(req.params.id);
     if (!payment) {
       return res.status(404).json({ message: 'Payment not found' });
     }
+
+    // Ensure the payment belongs to the accountant's school
+    if (String(payment.school) !== String(req.user.school)) {
+      return res.status(403).json({ message: 'You can only verify payments from your own school' });
+    }
+
+    payment.verifiedByAccountant = true;
+    payment.verifiedAt = new Date();
+    await payment.save();
 
     res.json({ message: 'Payment verified successfully', payment });
   } catch (error) {

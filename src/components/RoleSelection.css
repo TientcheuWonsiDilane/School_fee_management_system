@@ -67,6 +67,18 @@
     margin-bottom: 25px;
 }
 
+.role-note {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #3b82f6;
+  background: #eff6ff;
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 100px;
+  margin-bottom: 16px;
+  border: 1px solid #bfdbfe;
+}
+
 .select-btn {
     background: #f1f5f9;
     border: none;

@@ -10,22 +10,25 @@ const RoleSelection = () => {
       id: 'student',
       title: 'Student',
       icon: '🎓',
-      description: 'Track your fees and download receipts. (Admin-registered account)',
-      path: '/login/student'
+      description: 'Track your fees, view payment history, and download receipts.',
+      path: '/login/student',
+      note: 'Login only'
     },
     {
       id: 'bank',
       title: 'Bank Staff',
       icon: '🏦',
-      description: 'Verify deposits and update transaction records.',
-      path: '/login/bank'
+      description: 'Record deposits, verify payments, and manage transactions.',
+      path: '/login/bank',
+      note: 'Login only'
     },
     {
       id: 'accountant',
       title: 'Accountant',
       icon: '💼',
-      description: 'Audit financial reports and manage school funds.',
-      path: '/login/accountant'
+      description: 'Oversee finances, verify payments, or register your school.',
+      path: '/login/accountant',
+      note: 'Login / Register School'
     }
   ];
 
@@ -33,7 +36,7 @@ const RoleSelection = () => {
     <div className="role-container">
       <div className="role-header">
         <h1>Identity Portal</h1>
-        <p>Please select your role to continue to the login page.</p>
+        <p>Please select your role to continue.</p>
       </div>
 
       <div className="role-grid">
@@ -46,6 +49,7 @@ const RoleSelection = () => {
             <div className="role-icon">{role.icon}</div>
             <h3>{role.title}</h3>
             <p>{role.description}</p>
+            <div className="role-note">{role.note}</div>
             <button className="select-btn">Continue as {role.title}</button>
           </div>
         ))}
